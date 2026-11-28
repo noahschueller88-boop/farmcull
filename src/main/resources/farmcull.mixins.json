@@ -1,0 +1,10 @@
+{
+  "required": true,
+  "package": "dev.farmcull.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "EntityRenderManagerMixin",
+    "BlockEntityRenderManagerMixin"
+  ],
+  "injectors": { "defaultRequire": 1 }
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "farmcull",
+  "version": "1.0.0",
+  "name": "FarmCull",
+  "description": "Blendet Entities und Block Entities in einer Farm-Zone aus, nur Output bleibt sichtbar.",
+  "environment": "client",
+  "entrypoints": { "client": ["dev.farmcull.FarmCullClient"] },
+  "mixins": ["farmcull.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "fabric-api": "*"
+  }
+}
